@@ -1,0 +1,15 @@
+# Direct notebook dependencies for the project's Windows Python 3.13 kernel.
+stable-baselines3==2.9.2
+gymnasium[box2d]==1.3.0
+torch==2.8.0
+numpy==2.5.5
+matplotlib==3.11.2
+tqdm==4.70.1
+ipykernel==7.4.0
+pymle-diffusion==0.0.9
+scipy==1.18.1
+threadpoolctl==3.6.0
+botorch==0.18.1
+gpytorch==1.15.2
+pymoo==0.6.2
+filelock>=3

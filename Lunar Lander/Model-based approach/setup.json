@@ -1,0 +1,16 @@
+{
+  "synthetic_test": true,
+  "horizon_rounds": 200,
+  "n_hypervolume_repetitions": 1,
+  "hypervolume_repetitions_note": "Each repetition scores the same candidate margin sequences on a fresh set of held-out scenarios shared by all methods. The reported hypervolume is the mean of the repetition scores.",
+  "fitness_margin_bounds": [-10, 20],
+  "simulation_parameters_file": "../simulation parameters.json",
+  "xi_file": "../Model calibration/sweep_fits/agents_2_wet_7_96534778ae4e663c/Xi_matrix.json",
+  "synthetic_xi_file": "../Xi_matrices/Xi_test.json",
+  "optimizer_settings_file": "../../Compression coexistence/setup_model_based_reductionist_quantized.json",
+  "optimizer_settings_note": "Inherit the Cosmic Octopi MORBO, qNParEGO and NSGA-II settings, search and evaluation budgets, and seeds. Each decision sequence has horizon_rounds entries.",
+  "reference_costs": null,
+  "reference_scale": 1.01,
+  "reference_note": "A null reference fixes the two costs at reference_scale times the maximum possible overhead (KiB) and instability over the horizon. An explicit [overhead_KiB, instability] overrides this rule for all methods.",
+  "output_directory": "results"
+}

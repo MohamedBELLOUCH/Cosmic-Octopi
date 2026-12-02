@@ -5,7 +5,6 @@ from numbers import Real
 
 import gymnasium as gym
 import numpy as np
-from gymnasium.envs.box2d.lunar_lander import SCALE, VIEWPORT_H, VIEWPORT_W
 from gymnasium.utils import RecordConstructorArgs
 
 
@@ -24,6 +23,9 @@ class AdjustableLandingPad(gym.Wrapper, RecordConstructorArgs):
         gym.Wrapper.__init__(self, env)
 
     def reset(self, *, seed=None, options=None):
+        # A model-based simulation only samples widths and never resets a Box2D world.
+        from gymnasium.envs.box2d.lunar_lander import SCALE, VIEWPORT_H, VIEWPORT_W
+
         observation, info = self.env.reset(seed=seed, options=options)
         lander = self.unwrapped
         world_width = VIEWPORT_W / SCALE

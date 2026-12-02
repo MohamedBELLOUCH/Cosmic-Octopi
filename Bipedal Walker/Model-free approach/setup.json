@@ -1,0 +1,21 @@
+{
+  "synthetic_test": true,
+  "synthetic_note": "False uses live Stable-Baselines3 TD3 in both stages. True uses the Walker Ant test Xi in both stages.",
+  "n_online_rounds": 200,
+  "horizon_rounds": 200,
+  "n_hypervolume_repetitions": 1,
+  "always_upload_note": "Every synchronization-eligible walker uploads at each round. Each repetition scores this policy under RTS and STR on the same held-out seeds and cost reference as the bandits.",
+  "hypervolume_repetitions_note": "Each repetition scores the same candidate margin sequences on a fresh set of held-out scenarios shared by all methods. The reported hypervolume is the mean of the repetition scores.",
+  "budget_note": "Every walker completes ROUND episodes per online or held-out round. gamma_sync controls eligibility for exchange. Each held-out sequence starts with a fresh federation.",
+  "simulation_parameters_file": "../simulation parameters.json",
+  "bandit_settings_file": "../../Model-free baseline/setup_model_free_reductionist.json",
+  "synthetic_xi_file": "../Xi_matrices/Xi_test.json",
+  "n_random_sequences": 20,
+  "n_held_out_scenarios": 10,
+  "reference_costs": null,
+  "reference_scale": 1.01,
+  "reference_note": "A null reference uses reference_scale times the maximum overhead (KiB) and instability over the held-out horizon.",
+  "checkpoint_every_rounds": 5,
+  "evaluation_workers": 4,
+  "output_directory": "results"
+}

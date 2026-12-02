@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "source_class": "Ant",
+  "source_file": "../../Model calibration/Xi_matrix.json",
+  "process_id": "ou",
+  "LunarLander-v3": [
+    [0.9, 0, 0, 0],
+    [0.2, 0, 0, 0],
+    [1, 0.01, 0.01, 0.01],
+    [20, -9.210340371976184, 5.298317366548036, -2.3025850929940455]
+  ],
+  "feature_order": [
+    "mean_contributor_fitness",
+    "number_of_contributors",
+    "receiver_inter_flag_percent",
+    "intercept"
+  ],
+  "target_order": [
+    "first_episode_return",
+    "log_mean_reversion_rate",
+    "log_long_term_cumulative_reward",
+    "log_sigma"
+  ],
+  "model_size_kib": 45.25
+}

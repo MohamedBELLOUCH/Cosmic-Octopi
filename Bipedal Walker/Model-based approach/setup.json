@@ -1,0 +1,18 @@
+{
+  "synthetic_test": true,
+  "horizon_rounds": 200,
+  "n_hypervolume_repetitions": 1,
+  "always_upload_note": "Every synchronization-eligible walker uploads at each round. Each repetition scores this policy under RTS and STR on the same held-out seeds and cost reference as the algorithms.",
+  "hypervolume_repetitions_note": "Each repetition scores the same candidate margin sequences on a fresh set of held-out scenarios shared by all methods. The reported hypervolume is the mean of the repetition scores.",
+  "fitness_margin_bounds": [-10, 20],
+  "simulation_parameters_file": "../simulation parameters.json",
+  "xi_file": null,
+  "xi_file_note": "A null xi_file selects the fitted Walker matrix for the calibration settings in the simulation parameters, or the standalone Model calibration/Xi_matrix.json. An explicit path selects a particular saved fit.",
+  "synthetic_xi_file": "../Xi_matrices/Xi_test.json",
+  "optimizer_settings_file": "../../Compression coexistence/setup_model_based_reductionist_quantized.json",
+  "optimizer_settings_note": "Inherit the Cosmic Octopi MORBO, qNParEGO and NSGA-II settings, search and evaluation budgets, and seeds. Each decision sequence has horizon_rounds entries.",
+  "reference_costs": null,
+  "reference_scale": 1.01,
+  "reference_note": "A null reference fixes the two costs at reference_scale times the maximum possible overhead (KiB of TD3 actor and critics) and instability over the horizon. An explicit [overhead_KiB, instability] overrides this rule for all methods.",
+  "output_directory": "results"
+}

@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "n_agents": 20,
+  "ROUND": 20,
+  "horizon": 5,
+  "fitness_margin": 0,
+  "gamma_seg": 10,
+  "mean_segment_length": 34,
+  "gamma_sync": 0.9,
+  "temperature": 2,
+  "scaling_constant": 1,
+  "td3": {
+    "net_arch": [400, 300],
+    "learning_rate": 0.001,
+    "gamma": 0.98,
+    "tau": 0.005,
+    "buffer_size": 200000,
+    "batch_size": 256,
+    "learning_starts": 10000,
+    "gradient_steps": 1,
+    "policy_delay": 2,
+    "target_policy_noise": 0.2,
+    "target_noise_clip": 0.5,
+    "action_noise_std": 0.1
+  },
+  "calibration": {
+    "n_agents": 2,
+    "n_wet_experiments": 7,
+    "post_aggregation_episodes": 100,
+    "ridge_alpha": 2,
+    "ou_fit_bounds": {
+      "mean_reversion_rate": [0.00001, 2],
+      "long_term_cumulative_reward": [0.001, 10000],
+      "sigma": [0.0001, 2000]
+    }
+  },
+  "validation": {
+    "n_scenarios": 3,
+    "fitness_margin_bounds": [-5, 10]
+  }
+}

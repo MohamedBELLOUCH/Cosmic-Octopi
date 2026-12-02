@@ -1,0 +1,16 @@
+{
+  "simulation_parameters_file": "../simulation parameters.json",
+  "synthetic_test": true,
+  "synthetic_xi_file": "../Xi_matrices/Xi_test.json",
+  "process_ids": ["ou", "peral_verhulst", "cir"],
+  "fitting_scheme_ids": ["exact_mle", "kessler_mle", "ozaki_mle"],
+  "agent_counts": [6, 7, 8],
+  "wet_experiment_counts": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "post_aggregation_episodes": 5000,
+  "validation": {
+    "n_scenarios": 10,
+    "horizon_rounds": 100,
+    "fitness_margin_bounds": [-10, 50.0]
+  },
+  "bootstrap_replicates": 500
+}

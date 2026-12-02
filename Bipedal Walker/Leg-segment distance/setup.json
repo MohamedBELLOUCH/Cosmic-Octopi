@@ -1,0 +1,23 @@
+{
+  "gamma_seg_values": [10, 50, 100],
+  "n_agents": 5,
+  "n_episodes": 250,
+  "episodes_per_round": 20,
+  "mean_segment_length": 34.0,
+  "n_repetitions": 1,
+  "seed": 42,
+  "td3": {
+    "net_arch": [400, 300],
+    "learning_rate": 0.001,
+    "gamma": 0.98,
+    "tau": 0.005,
+    "buffer_size": 200000,
+    "batch_size": 256,
+    "learning_starts": 10000,
+    "gradient_steps": 1,
+    "policy_delay": 2,
+    "target_policy_noise": 0.2,
+    "target_noise_clip": 0.5,
+    "action_noise_std": 0.1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "ROUND": [2, 6, 10],
+  "simulation_parameters_file": "../simulation parameters.json",
+  "synthetic_test": true,
+  "synthetic_xi_file": "../Xi_matrices/Xi_test.json",
+  "xi_file": null,
+  "n_independent_runs": 600,
+  "horizon_rounds": 150,
+  "n_arms": 20,
+  "fitness_margin_bounds": [-10, 20],
+  "seed": 20260916,
+  "workers": 2,
+  "statistics": {
+    "independence_horizons": [20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 150],
+    "cutoff_horizons": [20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120],
+    "alpha": 0.01,
+    "seed": 20260919,
+    "max_lag": 5,
+    "ljung_box_permutations": 4999,
+    "autohsic_bootstrap_draws": 4999,
+    "bds_permutations": 4999,
+    "bds_distance_multiplier": 1.5,
+    "mats_bootstrap_draws": 9999
+  }
+}

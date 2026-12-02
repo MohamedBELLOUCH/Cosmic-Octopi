@@ -1,3 +1,5 @@
 # Separate upstream clone. Its URL and revision are recorded in the notebook.
 /cleanrl/
 /.venv/
+/Model calibration/trajectory_cache/
+/Diagnostics/cache/

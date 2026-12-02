@@ -1,0 +1,22 @@
+{
+  "gamma_flag_values": [10, 50, 100],
+  "n_agents": 10,
+  "n_episodes": 300,
+  "episodes_per_round": 20,
+  "mean_flag_distance": 30.0,
+  "n_repetitions": 1,
+  "seed": 42,
+  "dqn": {
+    "learning_rate": 0.00063,
+    "discount": 0.99,
+    "buffer_size": 50000,
+    "batch_size": 128,
+    "warmup_steps": 1000,
+    "train_every": 4,
+    "updates_per_batch": 4,
+    "target_interval": 250,
+    "start_epsilon": 1.0,
+    "end_epsilon": 0.1,
+    "exploration_decay_steps": 24000
+  }
+}

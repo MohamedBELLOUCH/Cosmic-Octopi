@@ -1,0 +1,62 @@
+{
+  "process_id": "ou",
+  "fitting_scheme_id": "exact_mle",
+  "LunarLander-v3": [
+    [
+      -0.5967084114937256,
+      -0.002710813754108678,
+      -0.00040598438537278796,
+      -0.0004856814733725985
+    ],
+    [
+      -4.910751015214922,
+      0.013493508362708217,
+      -0.14640574170540313,
+      0.005015623162017798
+    ],
+    [
+      1.419009079016785,
+      0.03152197725327501,
+      0.03292052386196262,
+      0.0200469253899184
+    ],
+    [
+      -296.3321521666422,
+      -2.351033575215827,
+      3.652543791056411,
+      4.365522242710237
+    ]
+  ],
+  "feature_order": [
+    "mean_contributor_fitness",
+    "number_of_contributors",
+    "receiver_inter_flag_percent",
+    "intercept"
+  ],
+  "target_order": [
+    "first_episode_return",
+    "log_mean_reversion_rate",
+    "log_long_term_cumulative_reward",
+    "log_sigma"
+  ],
+  "model_size_kib": 45.25,
+  "wet_data": "trajectory_cache/training/wet_experiments_ea261e432b7adea7",
+  "n_wet_experiments": 7,
+  "valid_paths": 21,
+  "mu_lower_bound_hits": 0,
+  "ridge_alpha": 2.0,
+  "ou_fit_bounds": {
+    "mean_reversion_rate": [
+      1e-05,
+      2.0
+    ],
+    "long_term_cumulative_reward": [
+      0.001,
+      10000.0
+    ],
+    "sigma": [
+      0.0001,
+      2000.0
+    ]
+  }
+}
