@@ -1,0 +1,39 @@
+{
+  "n": [5, 10, 15, 20, 25, 30, 35, 40],
+  "N": 1000,
+  "seed": 42,
+  "initial_return": 80.0,
+  "processes": {
+    "ou": {
+      "mean_reversion_rate": 0.1,
+      "long_term_cumulative_reward": 100.0,
+      "sigma": 5.0
+    },
+    "cir": {
+      "mean_reversion_rate": 0.1,
+      "long_term_cumulative_reward": 100.0,
+      "sigma": 0.5
+    },
+    "peral_verhulst": {
+      "competition_rate": 0.001,
+      "carrying_capacity": 100.0,
+      "relative_volatility": 0.05
+    }
+  },
+  "fitting_scheme_ids": ["exact_mle", "kessler_mle", "ozaki_mle"],
+  "ou_fit_bounds": {
+    "mean_reversion_rate": [0.00001, 2.0],
+    "long_term_cumulative_reward": [0.001, 10000.0],
+    "sigma": [0.0001, 2000.0]
+  },
+  "cir_fit_bounds": {
+    "mean_reversion_rate": [0.00001, 2.0],
+    "long_term_cumulative_reward": [0.001, 10000.0],
+    "sigma": [0.0001, 2000.0]
+  },
+  "peral_verhulst_fit_bounds": {
+    "competition_rate": [1e-9, 2.0],
+    "carrying_capacity": [0.001, 10000.0],
+    "relative_volatility": [1e-7, 5.0]
+  }
+}

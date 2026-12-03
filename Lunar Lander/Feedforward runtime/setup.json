@@ -1,0 +1,10 @@
+{
+  "n": [10,20,30,40,50,60,70,80,90,100,110,120,130,140,150,160,170,180,190,200],
+  "ROUND": [10, 20, 30],
+  "N": 10,
+  "seed": 42,
+  "fitness_margin_bounds": [-10, 20],
+  "synthetic_test": true,
+  "simulation_parameters_file": "../simulation parameters.json",
+  "synthetic_xi_file": "../Xi_matrices/Xi_test.json"
+}

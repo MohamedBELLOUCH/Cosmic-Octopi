@@ -4,7 +4,7 @@
   "n_episodes": 250,
   "episodes_per_round": 20,
   "mean_segment_length": 34.0,
-  "n_repetitions": 1,
+  "n_repetitions": 5,
   "seed": 42,
   "td3": {
     "net_arch": [400, 300],
